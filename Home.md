@@ -1,10 +1,4 @@
-# QubitTool Community
-
-[![Website](https://img.shields.io/badge/Website-qubittool.com-blue)](https://qubittool.com)
-[![GitHub issues](https://img.shields.io/github/issues/qubittool/qubittool)](https://github.com/qubittool/qubittool/issues)
-[![License](https://img.shields.io/github/license/qubittool/qubittool)](./LICENSE)
-
-**QubitTool** is a free online toolkit for developers, designed to boost your productivity.
+**[QubitTool](https://qubittool.com)** is a free online toolkit for developers, designed to boost your productivity.
 
 ---
 
